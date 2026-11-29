@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mutmut
-  version: "3.8.0"
+  version: "3.9.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: bc670276518f893ab356f1d28826c49b7e606e7cf89c300e3888c0b52fc1d2ed
+  sha256: 2edf21298646f088d86f516b81514aa3da4f58eacd85750fba73b362daeaa64e
 
 build:
   number: 0
