@@ -36,6 +36,8 @@ requirements:
 
 tests:
   - script:
+      # mutmut loads its config (incl. source path guessing) even for --help
+      - mkdir -p src
       - mutmut --help
   - python:
       imports:
